@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- PRIMARY SEO -->
+    <title>Nyein Min Htet | Full-Stack Developer</title>
+    <meta name="title" content="Nyein Min Htet | Full-Stack Developer" />
+    <meta
+      name="description"
+      content="Frontend & Full-Stack Developer building fast, modern websites, web applications, and business systems."
+    />
+    <meta
+      name="keywords"
+      content="Nyein Min Htet, Web Developer Myanmar, Frontend Developer, Website Developer, Web Application Developer"
+    />
+    <meta name="author" content="Nyein Min Htet" />
+
+    <!-- OPEN GRAPH / SOCIAL META TAGS -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nyeinminhtet.vercel.app" />
+    <meta
+      property="og:title"
+      content="Nyein Min Htet | Web & Software Developer"
+    />
+    <meta
+      property="og:description"
+      content="Fast, modern websites and custom web systems for businesses."
+    />
+    <meta property="og:image" content="/images/2.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800;900&display=swap");
+
+      body {
+        background-color: #080b09;
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+
+      .dark-card {
+        background: #111713;
+      }
+
+      .lime-badge {
+        background: #a3e635;
+        color: #090d0b;
+      }
+
+      .lime-text {
+        color: #a3e635;
+      }
+
+      .touch-social-btn {
+        background: rgba(255, 255, 255, 0.07);
+        color: #cbd5e1;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .touch-social-btn:active,
+      .touch-social-btn:hover {
+        background: rgba(163, 230, 53, 0.25);
+        color: #a3e635;
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+  <body
+    class="text-slate-100 min-h-screen flex justify-center items-start sm:items-center p-0 sm:p-4"
+  >
+    <!-- MAIN CONTAINER -->
+    <main
+      class="w-full max-w-sm mx-auto bg-[#0d120f] min-h-screen sm:min-h-0 sm:rounded-[40px] overflow-hidden shadow-2xl flex flex-col justify-between border border-white/5"
+    >
+      <div>
+        <!-- HERO SECTION -->
+        <section
+          class="p-6 pt-7 pb-6 relative rounded-b-[36px] bg-[#111713] space-y-5"
+        >
+          <!-- TOP NAV -->
+          <div class="flex justify-between items-center z-10">
+            <div class="flex items-center gap-1.5 text-slate-400">
+              <i data-lucide="terminal" class="w-4 h-4 text-lime-400"></i>
+              <span class="text-[11px] font-bold tracking-wider uppercase"
+                >DEV.CARD</span
+              >
+            </div>
+            <button
+              onclick="toggleLanguage()"
+              class="bg-white/5 text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 hover:bg-white/10 transition-all text-slate-200 border border-white/5"
+            >
+              <i data-lucide="globe" class="w-3.5 h-3.5 text-lime-400"></i>
+              <span id="lang-label">မြန်မာ</span>
+            </button>
+          </div>
+
+          <!-- PROFILE PHOTO + SOCIALS ROW -->
+          <div class="flex items-center justify-between pt-1 gap-2">
+            <div class="relative w-20 h-20 flex-shrink-0">
+              <img
+                src="/images/2.png"
+                alt="Nyein Min Htet - Web Developer"
+                class="w-full h-full object-cover rounded-2xl shadow-xl border border-white/10"
+              />
+            </div>
+
+            <!-- FLOATING SOCIAL ROW -->
+            <div
+              class="flex items-center gap-1.5 bg-black/60 p-1.5 rounded-full backdrop-blur-md border border-white/5"
+            >
+              <a
+                href="https://t.me/coding_nmh"
+                target="_blank"
+                class="touch-social-btn"
+                aria-label="Telegram"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1.2em"
+                  height="1.2em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.75"
+                    d="M21 5L2 12.5l7 1M21 5l-2.5 15L9 13.5M21 5L9 13.5m0 0V19l3.249-3.277"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://discordapp.com/users/1021781066765303828"
+                target="_blank"
+                class="touch-social-btn"
+                aria-label="Discord"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1.2em"
+                  height="1.2em"
+                  viewBox="0 0 24 24"
+                >
+                  <g
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.75"
+                  >
+                    <path d="M5.5 16c5 2.5 8 2.5 13 0" />
+                    <path
+                      d="m15.5 17.5l1 2s4.171-1.328 5.5-3.5c0-1 .53-8.147-3-10.5c-1.5-1-4-1.5-4-1.5l-1 2h-2"
+                    />
+                    <path
+                      d="m8.528 17.5l-1 2s-4.171-1.328-5.5-3.5c0-1-.53-8.147 3-10.5c1.5-1 4-1.5 4-1.5l1 2h2"
+                    />
+                    <path
+                      d="M8.5 14c-.828 0-1.5-.895-1.5-2s.672-2 1.5-2s1.5.895 1.5 2s-.672 2-1.5 2m7 0c-.828 0-1.5-.895-1.5-2s.672-2 1.5-2s1.5.895 1.5 2s-.672 2-1.5 2"
+                    />
+                  </g>
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/959796938980"
+                target="_blank"
+                class="touch-social-btn"
+                aria-label="WhatsApp"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1.2em"
+                  height="1.2em"
+                  viewBox="0 0 24 24"
+                >
+                  <g
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.75"
+                  >
+                    <path
+                      d="M22 12c0 5.523-4.477 10-10 10a9.96 9.96 0 0 1-5-1.338L2 21.5l.832-5.5A10 10 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10"
+                    />
+                    <path
+                      d="m12.96 13.868l2.08-.406l1.96.753v1.823c0 .607-.522 1.07-1.11.94c-1.523-.334-4.29-1.174-6.212-3.11c-1.83-1.843-2.455-4.41-2.668-5.827C6.925 7.474 7.374 7 7.943 7h1.894l.735 1.969l-.389 2.101"
+                    />
+                  </g>
+                </svg>
+              </a>
+              <a
+                href="mailto:nyeinminhtet.dev@gmail.com"
+                class="touch-social-btn"
+                aria-label="Email"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1.2em"
+                  height="1.2em"
+                  viewBox="0 0 32 32"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M32 6v20c0 1.135-.865 2-2 2h-2V9.849l-12 8.62l-12-8.62V28H2c-1.135 0-2-.865-2-2V6c0-.568.214-1.068.573-1.422A1.97 1.97 0 0 1 2 4h.667L16 13.667L29.333 4H30c.568 0 1.068.214 1.427.578c.359.354.573.854.573 1.422"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- BOLD NAME & STATUS -->
+          <div class="space-y-2 pt-1">
+            <h1
+              class="text-4xl font-black tracking-tight leading-none text-white uppercase"
+            >
+              NYEIN<br />MIN HTET
+            </h1>
+            <div class="flex items-center justify-between pt-1">
+              <p class="text-xs font-bold lime-text uppercase tracking-wider">
+                Full-Stack Developer
+              </p>
+
+              <span
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lime-400/10 text-lime-400 text-[10px] font-bold border border-lime-400/20"
+              >
+                <span
+                  class="w-1.5 h-1.5 rounded-full bg-lime-400 animate-pulse"
+                ></span>
+                <span data-i18n="status">Open to Work</span>
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTENT CONTAINER -->
+        <div class="p-5 space-y-4">
+          <!-- Intro Quote Box -->
+          <div class="dark-card p-4 rounded-2xl border border-white/5">
+            <p
+              class="text-xs text-slate-300 leading-relaxed font-medium"
+              data-i18n="intro"
+            >
+              "Hi, I'm Nyein Min Htet. I design & build fast websites, web apps,
+              and online systems for businesses."
+            </p>
+
+            <!-- Tech Icons -->
+            <div class="flex items-center gap-2 pt-3">
+              <div
+                class="bg-white/5 p-2 rounded-xl text-lime-400"
+                title="Web Development"
+              >
+                <i data-lucide="code-2" class="w-4 h-4"></i>
+              </div>
+              <div
+                class="bg-white/5 p-2 rounded-xl text-lime-400"
+                title="Modern UI Design"
+              >
+                <i data-lucide="layers" class="w-4 h-4"></i>
+              </div>
+              <div
+                class="bg-white/5 p-2 rounded-xl text-lime-400"
+                title="Databases & Systems"
+              >
+                <i data-lucide="database" class="w-4 h-4"></i>
+              </div>
+              <div
+                class="bg-white/5 p-2 rounded-xl text-lime-400"
+                title="Fast Performance"
+              >
+                <i data-lucide="zap" class="w-4 h-4"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- BENTO STATS & ACTION GRID -->
+          <div class="grid grid-cols-2 gap-3">
+            <a
+              href="https://nyeinminhtet.vercel.app"
+              target="_blank"
+              class="lime-badge p-4 rounded-2xl flex flex-col justify-between h-28 hover:scale-[1.02] transition-transform shadow-lg shadow-lime-400/10"
+            >
+              <i data-lucide="arrow-up-right" class="w-5 h-5 self-end"></i>
+              <div>
+                <span
+                  class="text-[10px] font-bold uppercase opacity-80 block"
+                  data-i18n="view_projects_sub"
+                  >Portfolio</span
+                >
+                <span
+                  class="text-sm font-extrabold uppercase leading-tight block"
+                  data-i18n="view_projects"
+                  >SEE MY WORK</span
+                >
+              </div>
+            </a>
+
+            <div
+              class="dark-card p-4 rounded-2xl flex flex-col justify-between h-28 border border-white/5"
+            >
+              <span
+                class="text-[10px] font-bold text-slate-400 uppercase tracking-wider"
+                data-i18n="val_title"
+                >Quality</span
+              >
+              <div>
+                <span
+                  class="text-xl font-extrabold lime-text"
+                  data-i18n="val_main"
+                  >Fast & Reliable</span
+                >
+                <span
+                  class="text-[11px] text-slate-400 block font-medium mt-0.5"
+                  data-i18n="val_sub"
+                  >Google SEO & Fast Loading</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- SERVICES LIST -->
+          <div class="space-y-2 pt-1">
+            <a
+              href="https://t.me/coding_nmh"
+              target="_blank"
+              class="dark-card p-3.5 rounded-2xl flex items-center justify-between hover:bg-white/5 transition-colors border border-white/5"
+            >
+              <div class="flex items-center gap-3">
+                <div class="p-2 rounded-xl bg-lime-400/10 text-lime-400">
+                  <i data-lucide="cpu" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h2
+                    class="text-xs font-bold text-white leading-none"
+                    data-i18n="s1_title"
+                  >
+                    Web Apps & Business Systems
+                  </h2>
+                  <p
+                    class="text-[10px] text-slate-400 mt-1"
+                    data-i18n="s1_desc"
+                  >
+                    Custom Software & Admin Dashboards
+                  </p>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+            </a>
+
+            <a
+              href="https://t.me/coding_nmh"
+              target="_blank"
+              class="dark-card p-3.5 rounded-2xl flex items-center justify-between hover:bg-white/5 transition-colors border border-white/5"
+            >
+              <div class="flex items-center gap-3">
+                <div class="p-2 rounded-xl bg-lime-400/10 text-lime-400">
+                  <i data-lucide="layout" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h2
+                    class="text-xs font-bold text-white leading-none"
+                    data-i18n="s2_title"
+                  >
+                    Business & Sales Websites
+                  </h2>
+                  <p
+                    class="text-[10px] text-slate-400 mt-1"
+                    data-i18n="s2_desc"
+                  >
+                    Modern Design & Fast Performance
+                  </p>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM HIRE BUTTON -->
+      <footer class="p-5 pt-2">
+        <a
+          href="https://t.me/coding_nmh"
+          target="_blank"
+          class="w-full lime-badge py-3.5 rounded-full font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_10px_25px_rgba(163,230,53,0.25)] hover:brightness-110 transition-all active:scale-95"
+        >
+          <span data-i18n="hire_btn">LET'S TALK</span>
+          <i data-lucide="send" class="w-4 h-4"></i>
+        </a>
+      </footer>
+    </main>
+
+    <script>
+      lucide.createIcons();
+
+      const translations = {
+        en: {
+          status: "Open to Work",
+          intro:
+            '"Hi, I\'m Nyein Min Htet. I design & build fast websites, web apps, and online systems for businesses."',
+          view_projects: "SEE MY WORK",
+          view_projects_sub: "Portfolio",
+          val_title: "Quality",
+          val_main: "Fast & Reliable",
+          val_sub: "Google SEO & Fast Loading",
+          s1_title: "Web Apps & Business Systems",
+          s1_desc: "Custom Software & Admin Dashboards",
+          s2_title: "Business & Sales Websites",
+          s2_desc: "Modern Design & Fast Performance",
+          hire_btn: "LET'S TALK",
+          toggle_label: "မြန်မာ",
+        },
+        my: {
+          status: "အလုပ်သစ်များ လက်ခံနေသည်",
+          intro:
+            '"မင်္ဂလာပါ၊ ငြိမ်းမင်းထက်ပါ။ စီးပွားရေးလုပ်ငန်းများအတွက် မြန်ဆန်လှပသော Website များနှင့် စီမံခန့်ခွဲမှု Web System များကို စနစ်တကျ ရေးဆွဲပေးနေပါတယ်။"',
+          view_projects: "လုပ်ငန်းစဉ်များကြည့်ရန်",
+          view_projects_sub: "လုပ်ခဲ့ဖူးသော Project များ",
+          val_title: "အရည်အသွေး",
+          val_main: "အလွန်မြန်ဆန်မှု",
+          val_sub: "Google SEO နှင့် မြန်ဆန်သော ရလဒ်",
+          s1_title: "Website နှင့် Web System ရေးဆွဲခြင်း",
+          s1_desc: "Admin Dashboards နှင့် စီမံခန့်ခွဲမှု စနစ်များ",
+          s2_title: "အရောင်းမြှင့် Marketing Website များ",
+          s2_desc: "ခေတ်မီလှပသော Design နှင့် မြန်ဆန်သော ရလဒ်",
+          hire_btn: "တိုက်ရိုက် ဆက်သွယ်ရန်",
+          toggle_label: "ENG",
+        },
+      };
+
+      let currentLang = "en";
+
+      function toggleLanguage() {
+        currentLang = currentLang === "en" ? "my" : "en";
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (translations[currentLang][key]) {
+            el.textContent = translations[currentLang][key];
+          }
+        });
+        document.getElementById("lang-label").textContent =
+          translations[currentLang].toggle_label;
+      }
+    </script>
+  </body>
+</html>
